@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projek Game</title>
+  <script type="importmap">
+      {
+        "imports": {
+            "three":
+            "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/":
+            "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+      }
+    </script>
+  <script type="module" crossorigin src="./assets/index-B3aG6hmP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CFi-8PW3.css">
+</head>
+
+<body>
+  <!-- <p id="cek">Benar</p>
+    <p id="ceks">Salah</p> -->
+  <div id="HTPBlur">
+    <div id="HTP1">
+      <p id="Head">CARA BERMAIN</p>
+      <p id="Greet">SELAMAT DATANG DI DUNIA PETUALANGAN!</p>
+      <p id="aGreet">Jelajahi lingkungan 3D dan temukan berbagai tantangan menarik di setiap bangunan. Selesaikan
+        seluruh
+        quest
+        untuk membuktikan kemampuan dan pengetahuanmu!</p>
+      <p id="Step">
+        1. Klik tombol PLAY untuk memulai permainan.<br>
+        2. Jelajahi lingkungan dan temukan bangunan yang tersedia.<br>
+        3. Klik salah satu bangunan untuk membuka quest.<br>
+        4. Jawab setiap pertanyaan dengan memilih jawaban yang paling tepat.<br>
+        5. Selesaikan seluruh pertanyaan untuk memperoleh skor.<br>
+        6. Kunjungi bangunan lainnya dan tuntaskan semua quest yang tersedia.
+      </p>
+      <p id="GoodL">GOOD LUCK & HAVE FUN!</p>
+      <button id="Back">KEMBALI</button>
+    </div>
+  </div>
+
+  <div id="Interface">
+    <img id="tittle" src="./assets/LOGO%20GAME-3seZEc0P.png">
+    <div id="interB">
+      <button id="Play">MULAI</button>
+      <button id="HTP">CARA BERMAIN</button>
+    </div>
+  </div>
+
+  <div id="questBlur">
+    <div id="Question" class="Question">
+      <p id="Material"></p>
+      <p id="Ask">Apa yang dimaksud dengan array?</p>
+      <button id="Close">X</button>
+      <div class="Option" id="Option">
+        <button id="A">A. Struktur data untuk menyimpan banyak nilai dengan tipe data yang sama</button>
+        <button id="B">B. Variabel untuk menyimpan satu nilai</button>
+        <button id="C">C. Perintah untuk mengulang kode</button>
+        <button id="D">D. Fungsi untuk menampilkan output</button>
+      </div>
+      <p id="Remained">0/5 Terjawab</p>
+    </div>
+  </div>
+
+  <div id="app"></div>
+</body>
+
+</html>
